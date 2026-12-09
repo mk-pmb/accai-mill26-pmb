@@ -17,6 +17,7 @@
   "private": true, "license": "ISC",
 
   "main": "src/index.mjs",
+  "bin": { "accai-gitbun": "cli.sh" },
   "scripts": { "test": "bash test/all.sh" },
   "directories": { "test": "test" },
   "eslintConfig": { "extends": "nodejs-pmb",
