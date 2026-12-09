@@ -1,16 +1,16 @@
-{ "name": "accai-gitbundler2610-pmb",
+{ "name": "accai-mill26-pmb",
   "version": "0.0.0",
   "description": "Share a git repo with the Academic Cloud Chat AI.",
   "keywords": [],
 
   "author": "M.K. (https://github.com/mk-pmb)",
-  "homepage": "https://github.com/mk-pmb/accai-gitbundler2610-pmb/#readme",
+  "homepage": "https://github.com/mk-pmb/accai-mill26-pmb/#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/mk-pmb/accai-gitbundler2610-pmb.git"
+    "url": "git+https://github.com/mk-pmb/accai-mill26-pmb.git"
   },
   "bugs": {
-    "url": "https://github.com/mk-pmb/accai-gitbundler2610-pmb/issues"
+    "url": "https://github.com/mk-pmb/accai-mill26-pmb/issues"
   },
   "contributors": [],
 
