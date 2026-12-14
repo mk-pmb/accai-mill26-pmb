@@ -11,6 +11,7 @@ Share a git repo with the Academic Cloud Chat AI.
 
 * [Glossary](docs/glossary.md):
   Many things in this project are named using an açaí metaphor.
+* [Features](docs/features/roadmap.md)
 
 * [Do I need an API key?](accloud/orga/api-key.obtain.md)
 * The "prior work" section now lives in the
