@@ -2,6 +2,8 @@
 Features
 ========
 
+See also: [Out-of-scope Features](out-of-scope.md)
+
 * [ ] Detect project circumstances, e.g. OS, software versions, git situation.
 * [ ] Assemble AI request (config, system prompt, initial message list)
       based on presets, circumstances, and user task.
