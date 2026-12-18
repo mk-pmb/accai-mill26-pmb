@@ -1,8 +1,10 @@
 ﻿
-Features
-========
+Features Roadmap
+================
 
-See also: [Out-of-scope Features](out-of-scope.md)
+__See also:__ [Out-of-scope Features](out-of-scope.md)
+&middot; [Harness Comparison](harness_comparison.md)
+
 
 * [ ] Detect project circumstances, e.g. OS, software versions, git situation.
 * [ ] Assemble AI request (config, system prompt, initial message list)
